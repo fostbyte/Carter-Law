@@ -3,99 +3,113 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Contact Carter Law & Associates for professional legal consultation. Call (713) 899-7044 or visit our office at 123 Legal Plaza.">
-    <title>About Me - Carter Law & Associates</title>
-    <link rel="icon" type="image/x-icon" href="assets/images/logo.ico">
+    <meta name="description" content="Meet Attorney Jaila Carter, founder of Carter Law & Associates, PLLC — dedicated legal representation in bankruptcy and trademark protection.">
+    <title>About Us - Carter Law & Associates</title>
+    <link rel="icon" href="assets/images/favicon.ico" sizes="any">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600&display=swap"></noscript>
     <link rel="stylesheet" href="assets/css/styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
     <!-- Header -->
     <header class="header">
-        <nav class="navbar">
-            <div class="nav-brand">
-                <img src="assets/images/carter-law-logo.jpg" alt="Carter Law & Associates Logo" class="nav-logo">
+        <nav class="navbar" aria-label="Primary">
+            <a href="index.html" class="nav-brand">
+                <picture>
+                    <source type="image/avif" srcset="assets/images/carter-law-logo-opt.avif">
+                    <source type="image/webp" srcset="assets/images/carter-law-logo-opt.webp">
+                    <img src="assets/images/carter-law-logo-opt.jpg" alt="Carter Law & Associates Logo" class="nav-logo" width="60" height="40" decoding="async">
+                </picture>
                 <div class="nav-text">
-                    <h1 class="logo"><a href="index.html">Carter Law & Associates</a></h1>
+                    <span class="logo">Carter Law & Associates</span>
                     <span class="tagline">Professional Legal Services</span>
                 </div>
-            </div>
-            <div class="nav-menu">
+            </a>
+            <div class="nav-menu" id="nav-menu">
                 <a href="index.html" class="nav-link">Home</a>
-                <a href="index.html#about" class="nav-link">About</a>
+                <a href="about.html" class="nav-link active" aria-current="page">About Us</a>
                 <a href="index.html#services" class="nav-link">Services</a>
-                <a href="about.html" class="nav-link">About Us</a>
-                <a href="contact.html" class="nav-link active">Contact</a>
+                <a href="contact.html" class="nav-link">Contact</a>
             </div>
-            <div class="nav-toggle">
-                <i class="fas fa-bars"></i>
-            </div>
+            <button type="button" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg>
+            </button>
         </nav>
     </header>
 
-    <!-- Page Header -->
-    <section class="page-header">
-        <div class="container">
-            <h1 class="page-title">About Us</h1>
-            <p class="page-subtitle">Meet Carter Law & Associates</p>
-        </div>
-    </section>
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">About Us</h1>
+                <p class="page-subtitle">Meet Carter Law & Associates</p>
+            </div>
+        </section>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <div class="about-content" style="display: grid; grid-template-columns: 1fr 2fr 1fr; gap: 2rem; align-items: center;">
-                <div class="about-image">
-                    <img src="assets/images/jayla headshot.jpg" alt="Attorney Carter" class="about-img" style="max-width: 100%; height: auto; border-radius: 8px;">
-                </div>
-                <div class="about-text">
-                    <h2 class="section-title">About Attorney Jaila Carter</h2>
-                    <p class="about-description">
-                        Attorney Jaila Carter is a dedicated legal professional committed to guiding clients through some of life’s most challenging financial moments. A proud graduate of Howard University in Washington, D.C., and South Texas College of Law in Houston, Texas, she combines strong academic training with a passion for service.
-                    </p>
-                    <p class="about-description">
-                        Attorney Carter advocates zealously for her clients, reassuring them that bankruptcy is not an ending but a powerful tool for creating a fresh start. She approaches each case with compassion, integrity, and determination, focusing on strategic solutions designed to restore confidence and open the door to new opportunities.
-                    </p>
-                    <p class="about-description">
-                        Carter Law & Associates, PLLC was founded on the principles of service, integrity, and results driven advocacy. While no outcome can ever be guaranteed, Attorney Carter ensures that every client receives personalized attention and representation rooted in compassion and professionalism.
-                    </p>
-                    <p class="about-description">
-                        Carter Law & Associates, PLLC is a boutique law firm committed to guiding clients through complex federal legal matters, with a focus on bankruptcy and trademark protection.
-                    </p>
-                    <p class="about-description">
-                        Led by Attorney Jaila Carter, licensed in New Jersey and authorized to practice in federal courts in the Southern District of Texas, New Jersey, and Nebraska, the firm provides clear, compassionate, and results-driven representation.
-                    </p>
-                    <p class="about-description">
-                        Based in Texas, Carter Law & Associates proudly supports clients across multiple jurisdictions, helping them move forward with confidence.
-                    </p>
-                </div>
-                <div class="about-image" style="display: flex; flex-direction: column; gap: 1rem;">
-                    <img src="assets/images/headshot2.jpg" alt="Attorney Carter" class="about-img" style="max-width: 100%; height: auto; border-radius: 8px;">
-                    <img src="assets/images/headshot3.png" alt="Attorney Carter" class="about-img" style="max-width: 100%; height: auto; border-radius: 8px;">
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <div class="about-page-grid">
+                    <div class="about-image">
+                        <picture>
+                            <source type="image/avif" srcset="assets/images/jayla-headshot-480w.avif 480w, assets/images/jayla-headshot-800w.avif 800w" sizes="(max-width: 900px) 92vw, 280px">
+                            <source type="image/webp" srcset="assets/images/jayla-headshot-480w.webp 480w, assets/images/jayla-headshot-800w.webp 800w" sizes="(max-width: 900px) 92vw, 280px">
+                            <img src="assets/images/jayla-headshot-480w.jpg" alt="Attorney Jaila Carter" class="about-img" width="480" height="600" fetchpriority="high" decoding="async">
+                        </picture>
+                    </div>
+                    <div class="about-text">
+                        <h2 class="section-title">About Attorney Jaila Carter</h2>
+                        <p class="about-description">
+                            Attorney Jaila Carter is a dedicated legal professional committed to guiding clients through some of life’s most challenging financial moments. A proud graduate of Howard University in Washington, D.C., and South Texas College of Law in Houston, Texas, she combines strong academic training with a passion for service.
+                        </p>
+                        <p class="about-description">
+                            Attorney Carter advocates zealously for her clients, reassuring them that bankruptcy is not an ending but a powerful tool for creating a fresh start. She approaches each case with compassion, integrity, and determination, focusing on strategic solutions designed to restore confidence and open the door to new opportunities.
+                        </p>
+                        <p class="about-description">
+                            Carter Law & Associates, PLLC was founded on the principles of service, integrity, and results-driven advocacy. While no outcome can ever be guaranteed, Attorney Carter ensures that every client receives personalized attention and representation rooted in compassion and professionalism.
+                        </p>
+                        <p class="about-description">
+                            Carter Law & Associates, PLLC is a boutique law firm committed to guiding clients through complex federal legal matters, with a focus on bankruptcy and trademark protection.
+                        </p>
+                        <p class="about-description">
+                            Led by Attorney Jaila Carter, licensed in New Jersey and authorized to practice in federal courts in the Southern District of Texas, New Jersey, and Nebraska, the firm provides clear, compassionate, and results-driven representation.
+                        </p>
+                        <p class="about-description">
+                            Based in Texas, Carter Law & Associates proudly supports clients across multiple jurisdictions, helping them move forward with confidence.
+                        </p>
+                    </div>
+                    <div class="about-image about-image-stack">
+                        <picture>
+                            <source type="image/avif" srcset="assets/images/headshot2-opt.avif">
+                            <source type="image/webp" srcset="assets/images/headshot2-opt.webp">
+                            <img src="assets/images/headshot2-opt.jpg" alt="Attorney Jaila Carter portrait" class="about-img" width="480" height="600" loading="lazy" decoding="async">
+                        </picture>
+                        <picture>
+                            <source type="image/avif" srcset="assets/images/headshot3-opt.avif">
+                            <source type="image/webp" srcset="assets/images/headshot3-opt.webp">
+                            <img src="assets/images/headshot3-opt.jpg" alt="Attorney Jaila Carter in office" class="about-img" width="451" height="640" loading="lazy" decoding="async">
+                        </picture>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Map Section -->
-    <section class="contact-map">
-        <div class="container">
-            <h2 class="section-title">Find Our Office</h2>
-            <div class="map-container">
-                <div class="map-placeholder">
-                    <i class="fas fa-map-marker-alt"></i>
-                    <h3>Carter Law & Associates Office Correspondence Location</h3>
-                    <p>801 Travis Street Suite 2101, Houston, TX 77002</p>
-                    <!-- <div class="map-directions">
-                        <p><strong>Parking:</strong> Validated parking available in the building garage</p>
-                        <p><strong>Public Transit:</strong> Blue Line Metro - Legal District Station (2 blocks)</p>
-                        <p><strong>Accessibility:</strong> Fully wheelchair accessible with elevator access</p>
-                    </div> -->
+        <!-- Office Section -->
+        <section class="contact-map">
+            <div class="container">
+                <h2 class="section-title">Find Our Office</h2>
+                <div class="map-container">
+                    <div class="map-placeholder">
+                        <svg class="icon icon-xl map-pin" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+                        <h3>Carter Law & Associates Office Correspondence Location</h3>
+                        <p>801 Travis Street Suite 2101, Houston, TX 77002</p>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
@@ -104,50 +118,50 @@
                 <div class="footer-section">
                     <h3 class="footer-title">Carter Law & Associates</h3>
                     <p class="footer-description">Professional legal services with integrity, dedication, and results.</p>
+                    <p class="footer-description">Authorized to Practice: State of New Jersey, Southern District of Texas, and Nebraska.</p>
                     <div class="footer-social">
-                        <a href="https://www.facebook.com/CarterLaw25" target="_blank" class="social-link"><i class="fab fa-facebook"></i></a>
-                        <a href="https://www.instagram.com/lawbycarter/" target="_blank" class="social-link"><i class="fab fa-instagram"></i></a>
-                        <!-- <a href="#" class="social-link"><i class="fab fa-twitter"></i></a> -->
+                        <a href="https://www.facebook.com/CarterLaw25" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Carter Law & Associates on Facebook">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99A10 10 0 0 0 22 12z"/></svg>
+                        </a>
+                        <a href="https://www.instagram.com/lawbycarter/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Carter Law & Associates on Instagram">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>
+                        </a>
                     </div>
                 </div>
-                
+
                 <div class="footer-section">
                     <h4 class="footer-subtitle">Practice Areas</h4>
                     <ul class="footer-links">
                         <li><a href="services/bankrupt.html">Bankruptcy</a></li>
-                        <li><a href="services/trademark.html">Intellectual Property-Trademarks</a></li>
-                        <!-- <li><a href="services/estate-planning.html">Estate Planning</a></li>
-                        <li><a href="services/business-law.html">Business Law</a></li> -->
+                        <li><a href="services/trademark.html">Intellectual Property – Trademarks</a></li>
                     </ul>
                 </div>
-                
+
                 <div class="footer-section">
                     <h4 class="footer-subtitle">Contact Info</h4>
                     <div class="contact-info">
-                        <p><i class="fas fa-map-marker-alt"></i> 801 Travis Street Suite 2101, Houston, TX 77002</p>
-                        <p><i class="fas fa-phone"></i> (713) 899-7044</p>
-                        <p><i class="fas fa-envelope"></i> jcarter@jmcarterlaw.com</p>
+                        <p><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> 801 Travis Street Suite 2101, Houston, TX 77002</p>
+                        <p><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/></svg> <a href="tel:+17138997044">(713) 899-7044</a></p>
+                        <p><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg> <a href="mailto:jcarter@jmcarterlaw.com">jcarter@jmcarterlaw.com</a></p>
                     </div>
                 </div>
-                
+
                 <div class="footer-section">
                     <h4 class="footer-subtitle">Office Hours</h4>
                     <div class="office-hours">
-                        <p>Monday - Friday: 9:00 AM - 5:00 PM</p>
+                        <p>Monday – Friday: 9:00 AM – 5:00 PM</p>
                         <p>Saturday: Closed</p>
                         <p>Sunday: Closed</p>
-                        <!-- <p class="emergency-note">Emergency consultations available 24/7</p> -->
                     </div>
                 </div>
             </div>
-            
+
             <div class="footer-bottom">
-                <p>&copy; 2025 Carter Law & Associates. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+                <p>&copy; 2026 Carter Law & Associates, PLLC. All rights reserved.</p>
             </div>
         </div>
     </footer>
 
-    <script src="assets/scripts.js"></script>
-
+    <script defer src="assets/scripts.js"></script>
 </body>
 </html>

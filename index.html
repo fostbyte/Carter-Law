@@ -3,230 +3,130 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Carter Law & Associates - Professional legal services with experienced attorneys specializing in personal injury, family law, estate planning, and business law.">
+    <meta name="description" content="Carter Law & Associates, PLLC is a boutique law firm providing personalized guidance in consumer and business bankruptcy and trademark protection.">
     <title>Carter Law & Associates - Professional Legal Services</title>
-    <link rel="icon" type="image/x-icon" href="assets/images/logo.ico">
+    <link rel="icon" href="assets/images/favicon.ico" sizes="any">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="image" href="assets/images/law-office-bg-1408w.avif" type="image/avif" media="(min-width: 769px)" fetchpriority="high">
+    <link rel="preload" as="image" href="assets/images/law-office-bg-800w.avif" type="image/avif" media="(max-width: 768px)" fetchpriority="high">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600&display=swap"></noscript>
     <link rel="stylesheet" href="assets/css/styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
 </head>
 <body>
     <!-- Header -->
     <header class="header">
-        <nav class="navbar">
-            <div class="nav-brand">
-                <img src="assets\images\carter-law-logo.jpg" alt="Carter Law & Associates Logo" class="nav-logo">
+        <nav class="navbar" aria-label="Primary">
+            <a href="index.html" class="nav-brand">
+                <picture>
+                    <source type="image/avif" srcset="assets/images/carter-law-logo-opt.avif">
+                    <source type="image/webp" srcset="assets/images/carter-law-logo-opt.webp">
+                    <img src="assets/images/carter-law-logo-opt.jpg" alt="Carter Law & Associates Logo" class="nav-logo" width="60" height="40" decoding="async">
+                </picture>
                 <div class="nav-text">
-                    <h1 class="logo">Carter Law & Associates</h1>
+                    <span class="logo">Carter Law & Associates</span>
                     <span class="tagline">Professional Legal Services</span>
                 </div>
-            </div>
-            <div class="nav-menu">
-                <a href="#home" class="nav-link">Home</a>
+            </a>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active" aria-current="page">Home</a>
                 <a href="about.html" class="nav-link">About Us</a>
                 <a href="#services" class="nav-link">Services</a>
                 <a href="contact.html" class="nav-link">Contact</a>
             </div>
-            <div class="nav-toggle">
-                <i class="fas fa-bars"></i>
-            </div>
+            <button type="button" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg>
+            </button>
         </nav>
     </header>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <h1 class="hero-title" style="padding-top: 20px; padding-left: 40px;" >Personalized legal guidance for a fresh start and lasting protection.</h1>
-            <p class="hero-subtitle" style="padding-top: 20px; padding-right: 40px; "> Carter Law & Associates, PLLC is a boutique bankruptcy law firm helping individuals and businesses overcome financial challenges. We provide personalized guidance in consumer and business bankruptcy matters, with practical solutions designed to give you a fresh start and peace of mind.</p>
-            <div class="hero-cta" style="margin-left: 40px;">
-    <a href="contact.html" class="btn btn-primary">Free Consultation</a>
-    <a href="#services" class="btn btn-secondary">Our Services</a>
-</div>
-
-        </div>
-        <!-- <div class="hero-image">
-            <img src="assets/images/placeholder.svg" alt="Professional legal consultation" class="hero-img">
-        </div> -->
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <div class="about-content">
-                <div class="about-text">
-                    <h2 class="section-title">About Carter Law & Associates</h2>
-                    <p class="about-description">
-                        Jaila Carter is a dedicated legal professional who founded Carter Law & Associates, PLLC, a virtual boutique law firm. She is committed to guiding clients through challenging times with compassion, integrity, and determination, specializing in bankruptcy and trademark protection.
-                    </p>
-                    <p class="about-description">
-                        A proud graduate of Howard University and the South Texas College of Law, Attorney Carter is licensed to practice in New Jersey and is authorized to practice in federal courts in Texas, New Jersey, and Nebraska. She works with clients across multiple jurisdictions, approaching each case with strategic solutions aimed at restoring confidence and opening doors to new opportunities.
-                    </p>
-                    <p class="about-description">
-                    Her firm is built on the principles of service and professionalism, ensuring that every client receives personalized attention and representation as they move forward with confidence.
-                    </p>
-                    
-                    <!-- <div class="about-stats">
-                        <!-- <div class="stat">
-                            <span class="stat-number">25+</span>
-                            <span class="stat-label">Years Experience</span>
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-copy">
+                        <h1 class="hero-title">Personalized legal guidance for a fresh start and lasting protection.</h1>
+                        <div class="hero-cta">
+                            <a href="contact.html" class="btn btn-primary">Request a Consultation</a>
+                            <a href="#services" class="btn btn-secondary">Our Services</a>
                         </div>
-                        <div class="stat">
-                            <span class="stat-number">500+</span>
-                            <span class="stat-label">Cases Won</span>
-                        </div> -->
-                        <!-- <div class="stat">
-                            <span class="stat-number">100%</span>
-                            <span class="stat-label">Client Satisfaction</span>
-                        </div> 
-                    </div> -->
-                </div>
-                <div class="about-image">
-                    <img src="assets\images\jayla headshot.jpg" alt="Attorney Carter - CarterLaw25 Founder" class="about-img">
+                    </div>
+                    <p class="hero-subtitle">Carter Law & Associates, PLLC is a boutique bankruptcy and trademark law firm helping individuals and businesses overcome financial challenges and protect their brands. We provide personalized guidance with practical solutions designed to give you a fresh start and peace of mind.</p>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Services Section -->
-    <section id="services" class="services">
-        <div class="container">
-            <h2 class="section-title">Our Practice Areas</h2>
-            <p class="section-subtitle">Comprehensive legal services tailored to your needs</p>
-            <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-balance-scale"></i>
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2 class="section-title">About Carter Law & Associates</h2>
+                        <p class="about-description">
+                            Jaila Carter is a dedicated legal professional who founded Carter Law & Associates, PLLC, a virtual boutique law firm. She is committed to guiding clients through challenging times with compassion, integrity, and determination, specializing in bankruptcy and trademark protection.
+                        </p>
+                        <p class="about-description">
+                            A proud graduate of Howard University and the South Texas College of Law, Attorney Carter is licensed to practice in New Jersey and is authorized to practice in federal courts in Texas, New Jersey, and Nebraska. She works with clients across multiple jurisdictions, approaching each case with strategic solutions aimed at restoring confidence and opening doors to new opportunities.
+                        </p>
+                        <p class="about-description">
+                            Her firm is built on the principles of service and professionalism, ensuring that every client receives personalized attention and representation as they move forward with confidence.
+                        </p>
                     </div>
-                    <h3 class="service-title">Bankruptcy</h3>
-                    <p class="service-description">Bankruptcy is a legal process that allows individuals or businesses to eliminate or reorganize debt under federal law.</p>
-                    <a href="services/bankrupt.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
-                </div>
-                
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-users"></i>
-                    </div>
-                    <h3 class="service-title">Intellectual Property-Trademarks</h3>
-                    <p class="service-description">Comprehensive trademark protection services: registration, enforcement, and strategic brand defense for businesses and entrepreneurs.</p>
-                    <a href="services/trademark.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
-                </div>
-<!--                 
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-file-contract"></i>
-                    </div>
-                    <h3 class="service-title">Estate Planning</h3>
-                    <p class="service-description">Comprehensive estate planning services including wills, trusts, and probate administration.</p>
-                    <a href="services/estate-planning.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
-                </div>
-                
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-building"></i>
-                    </div>
-                    <h3 class="service-title">Business Law</h3>
-                    <p class="service-description">Strategic legal counsel for businesses, from formation to complex commercial transactions.</p>
-                    <a href="services/business-law.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
-                </div>
-                
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-shield-alt"></i>
-                    </div>
-                    <h3 class="service-title">Criminal Defense</h3>
-                    <p class="service-description">Aggressive defense representation for individuals facing criminal charges.</p>
-                    <a href="services/criminal-defense.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
-                </div>
-                
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-home"></i>
-                    </div>
-                    <h3 class="service-title">Real Estate Law</h3>
-                    <p class="service-description">Expert guidance for property transactions, disputes, and real estate investments.</p>
-                    <a href="services/real-estate.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
-                </div> -->
-            </div>
-        </div>
-    </section>
-
-    <!-- Reviews Section
-    <section id="reviews" class="reviews">
-        <div class="container">
-            <h2 class="section-title">What Our Clients Say</h2>
-            <div class="reviews-grid">
-                <div class="review-card">
-                    <div class="review-header">
-                        <div class="review-stars">
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                        </div>
-                        <span class="review-source">Google Review</span>
-                    </div>
-                    <p class="review-text">"Carter Law & Associates provided exceptional representation during my personal injury case. Their attention to detail and commitment to getting the best outcome was impressive. I highly recommend their services."</p>
-                    <div class="review-author">
-                        <strong>Sarah Johnson</strong>
-                        <span>2 weeks ago</span>
-                    </div>
-                </div>
-                
-                <div class="review-card">
-                    <div class="review-header">
-                        <div class="review-stars">
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                        </div>
-                        <span class="review-source">Google Review</span>
-                    </div>
-                    <p class="review-text">"Professional, knowledgeable, and compassionate. The team at Carter Law & Associates guided me through a difficult divorce with expertise and care. I couldn't have asked for better representation."</p>
-                    <div class="review-author">
-                        <strong>Michael Davis</strong>
-                        <span>1 month ago</span>
-                    </div>
-                </div>
-                
-                <div class="review-card">
-                    <div class="review-header">
-                        <div class="review-stars">
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                        </div>
-                        <span class="review-source">Google Review</span>
-                    </div>
-                    <p class="review-text">"Outstanding legal services for our business formation and contract negotiations. Carter Law & Associates understands business needs and provides practical solutions. Highly professional team."</p>
-                    <div class="review-author">
-                        <strong>Lisa Chen</strong>
-                        <span>3 weeks ago</span>
+                    <div class="about-image">
+                        <picture>
+                            <source type="image/avif" srcset="assets/images/jayla-headshot-480w.avif 480w, assets/images/jayla-headshot-800w.avif 800w" sizes="(max-width: 768px) 92vw, 540px">
+                            <source type="image/webp" srcset="assets/images/jayla-headshot-480w.webp 480w, assets/images/jayla-headshot-800w.webp 800w" sizes="(max-width: 768px) 92vw, 540px">
+                            <img src="assets/images/jayla-headshot-800w.jpg" alt="Attorney Jaila Carter, Founder of Carter Law & Associates" class="about-img" width="800" height="1000" loading="lazy" decoding="async">
+                        </picture>
                     </div>
                 </div>
             </div>
-        </div>
-    </section> -->
+        </section>
 
-    <!-- Map Section -->
-    <section class="map-section">
-        <div class="container">
-            <h2 class="section-title">Correspondence Office</h2>
-            <div class="map-container">
-                <div class="map-placeholder">
-                    <i class="fas fa-map-marker-alt"></i>
-                    <p>801 Travis Street Suite 2101, Houston, TX 77002</p>
-                    <p><strong>Phone:</strong> (713) 899-7044</p>
-                    <p><strong>Email:</strong> jcarter@jmcarterlaw.com</p>
+        <!-- Services Section -->
+        <section id="services" class="services">
+            <div class="container">
+                <h2 class="section-title">Our Practice Areas</h2>
+                <p class="section-subtitle">Comprehensive legal services tailored to your needs</p>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg class="icon icon-xl" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3c-.55 0-1 .45-1 1v1.07A7.01 7.01 0 0 0 5.07 9H3v2h1.22l-2.1 5.26a3.5 3.5 0 0 0 6.76 0L6.78 11H11v8H7v2h10v-2h-4v-8h4.22l-2.1 5.26a3.5 3.5 0 0 0 6.76 0L19.78 11H21V9h-2.07A7.01 7.01 0 0 0 13 5.07V4c0-.55-.45-1-1-1zm-6.5 9.69L6.82 16H4.18l1.32-3.31zm13 0L19.82 16h-2.64l1.32-3.31z"/></svg>
+                        </div>
+                        <h3 class="service-title">Bankruptcy</h3>
+                        <p class="service-description">Bankruptcy is a legal process that allows individuals or businesses to eliminate or reorganize debt under federal law.</p>
+                        <a href="services/bankrupt.html" class="service-link">Learn More <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></a>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg class="icon icon-xl" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 6a3 3 0 0 1 3 3c0 1.3-.84 2.4-2 2.82V16h-2v-3.18A2.996 2.996 0 0 1 9 10a3 3 0 0 1 3-3z"/></svg>
+                        </div>
+                        <h3 class="service-title">Intellectual Property – Trademarks</h3>
+                        <p class="service-description">Comprehensive trademark protection services: registration, enforcement, and strategic brand defense for businesses and entrepreneurs.</p>
+                        <a href="services/trademark.html" class="service-link">Learn More <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></a>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+
+        <!-- Office Section -->
+        <section class="map-section">
+            <div class="container">
+                <h2 class="section-title">Correspondence Office</h2>
+                <div class="map-container">
+                    <div class="map-placeholder">
+                        <svg class="icon icon-xl map-pin" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+                        <p>801 Travis Street Suite 2101, Houston, TX 77002</p>
+                        <p><strong>Phone:</strong> <a href="tel:+17138997044">(713) 899-7044</a></p>
+                        <p><strong>Email:</strong> <a href="mailto:jcarter@jmcarterlaw.com">jcarter@jmcarterlaw.com</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
@@ -237,49 +137,48 @@
                     <p class="footer-description">Professional legal services with integrity, dedication, and results.</p>
                     <p class="footer-description">Authorized to Practice: State of New Jersey, Southern District of Texas, and Nebraska.</p>
                     <div class="footer-social">
-                        <a href="https://www.facebook.com/CarterLaw25" target="_blank" class="social-link"><i class="fab fa-facebook"></i></a>
-                        <a href="https://www.instagram.com/lawbycarter/" target="_blank" class="social-link"><i class="fab fa-instagram"></i></a>
-                        <!-- <a href="#" class="social-link"><i class="fab fa-twitter"></i></a> -->
+                        <a href="https://www.facebook.com/CarterLaw25" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Carter Law & Associates on Facebook">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99A10 10 0 0 0 22 12z"/></svg>
+                        </a>
+                        <a href="https://www.instagram.com/lawbycarter/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Carter Law & Associates on Instagram">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>
+                        </a>
                     </div>
                 </div>
-                
+
                 <div class="footer-section">
                     <h4 class="footer-subtitle">Practice Areas</h4>
                     <ul class="footer-links">
                         <li><a href="services/bankrupt.html">Bankruptcy</a></li>
-                        <li><a href="services/trademark.html">Intellectual Property-Trademarks</a></li>
-                        <!-- <li><a href="services/estate-planning.html">Estate Planning</a></li>
-                        <li><a href="services/business-law.html">Business Law</a></li> -->
+                        <li><a href="services/trademark.html">Intellectual Property – Trademarks</a></li>
                     </ul>
                 </div>
-                
+
                 <div class="footer-section">
                     <h4 class="footer-subtitle">Contact Info</h4>
                     <div class="contact-info">
-                        <p><i class="fas fa-map-marker-alt"></i> 801 Travis Street Suite 2101, Houston, TX 77002</p>
-                        <p><i class="fas fa-phone"></i> (713) 899-7044</p>
-                        <p><i class="fas fa-envelope"></i> jcarter@jmcarterlaw.com</p>
+                        <p><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> 801 Travis Street Suite 2101, Houston, TX 77002</p>
+                        <p><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/></svg> <a href="tel:+17138997044">(713) 899-7044</a></p>
+                        <p><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg> <a href="mailto:jcarter@jmcarterlaw.com">jcarter@jmcarterlaw.com</a></p>
                     </div>
                 </div>
-                
+
                 <div class="footer-section">
                     <h4 class="footer-subtitle">Office Hours</h4>
                     <div class="office-hours">
-                        <p>Monday - Friday: 9:00 AM - 5:00 PM</p>
+                        <p>Monday – Friday: 9:00 AM – 5:00 PM</p>
                         <p>Saturday: Closed</p>
                         <p>Sunday: Closed</p>
-                        <!-- <p class="emergency-note">Emergency consultations available 24/7</p> -->
                     </div>
                 </div>
             </div>
-            
+
             <div class="footer-bottom">
-                <p>&copy; 2025 Carter Law & Associates. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+                <p>&copy; 2026 Carter Law & Associates, PLLC. All rights reserved.</p>
             </div>
         </div>
     </footer>
-            
 
-<script src="assets/scripts.js"></script>
+    <script defer src="assets/scripts.js"></script>
 </body>
 </html>

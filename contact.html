@@ -3,67 +3,215 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Contact Carter Law & Associates for professional legal consultation. Call (713) 899-7044 or visit our office at 123 Legal Plaza.">
+    <meta name="description" content="Contact Carter Law & Associates for a bankruptcy or trademark consultation. Call (713) 899-7044 or submit an online inquiry.">
     <title>Contact Us - Carter Law & Associates</title>
-    <link rel="icon" type="image/x-icon" href="assets/images/logo.ico">
+    <link rel="icon" href="assets/images/favicon.ico" sizes="any">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600&display=swap"></noscript>
     <link rel="stylesheet" href="assets/css/styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
     <!-- Header -->
     <header class="header">
-        <nav class="navbar">
-            <div class="nav-brand">
-                <img src="assets/images/carter-law-logo.jpg" alt="Carter Law & Associates Logo" class="nav-logo">
+        <nav class="navbar" aria-label="Primary">
+            <a href="index.html" class="nav-brand">
+                <picture>
+                    <source type="image/avif" srcset="assets/images/carter-law-logo-opt.avif">
+                    <source type="image/webp" srcset="assets/images/carter-law-logo-opt.webp">
+                    <img src="assets/images/carter-law-logo-opt.jpg" alt="Carter Law & Associates Logo" class="nav-logo" width="60" height="40" decoding="async">
+                </picture>
                 <div class="nav-text">
-                    <h1 class="logo"><a href="index.html">Carter Law & Associates</a></h1>
+                    <span class="logo">Carter Law & Associates</span>
                     <span class="tagline">Professional Legal Services</span>
                 </div>
-            </div>
-            <div class="nav-menu">
+            </a>
+            <div class="nav-menu" id="nav-menu">
                 <a href="index.html" class="nav-link">Home</a>
                 <a href="about.html" class="nav-link">About Us</a>
                 <a href="index.html#services" class="nav-link">Services</a>
-                <a href="contact.html" class="nav-link active">Contact</a>
+                <a href="contact.html" class="nav-link active" aria-current="page">Contact</a>
             </div>
-            <div class="nav-toggle">
-                <i class="fas fa-bars"></i>
-            </div>
+            <button type="button" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg>
+            </button>
         </nav>
     </header>
 
-    <!-- Page Header -->
-    <section class="page-header">
-        <div class="container">
-            <h1 class="page-title">Contact Us</h1>
-            <p class="page-subtitle">Get in touch for a free consultation</p>
-        </div>
-    </section>
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">Contact Us</h1>
+                <p class="page-subtitle">Submit an inquiry and our office will follow up with you promptly.</p>
+            </div>
+        </section>
 
-    <!-- Calendly inline widget begin -->
-    <div class="calendly-inline-widget" data-url="https://calendly.com/jcarter-4y7h/client-meeting" style="width:100%;height:100vh;"></div>
-    <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
-    <!-- Calendly inline widget end -->
+        <!-- Inquiry Form & Contact Info -->
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-content">
+                    <div class="contact-form-wrapper">
+                        <h2 id="inquiry-heading" class="contact-heading">Send Us an Inquiry</h2>
+                        <p class="contact-intro">Enter your contact details and a brief overview of your legal matter. Our office will review your inquiry and respond during business hours.</p>
 
-    <!-- Map Section -->
-    <section class="contact-map">
-        <div class="container">
-            <h2 class="section-title">Find Our Office</h2>
-            <div class="map-container">
-                <div class="map-placeholder">
-                    <i class="fas fa-map-marker-alt"></i>
-                    <h3>Carter Law & Associates Office Correspondence Location</h3>
-                    <p>801 Travis Street Suite 2101, Houston, TX 77002</p>
-                    <!-- <div class="map-directions">
-                        <p><strong>Parking:</strong> Validated parking available in the building garage</p>
-                        <p><strong>Public Transit:</strong> Blue Line Metro - Legal District Station (2 blocks)</p>
-                        <p><strong>Accessibility:</strong> Fully wheelchair accessible with elevator access</p>
-                    </div> -->
+                        <form
+                            id="inquiry-form"
+                            name="client-inquiry"
+                            method="POST"
+                            action="/thank-you"
+                            data-netlify="true"
+                            netlify-honeypot="bot-field"
+                            class="contact-form"
+                            aria-labelledby="inquiry-heading"
+                        >
+                            <input type="hidden" name="form-name" value="client-inquiry">
+                            <input type="hidden" name="subject" value="New Client Inquiry — Carter Law & Associates (%{submissionId})">
+                            <p class="visually-hidden" aria-hidden="true">
+                                <label>Do not fill this out if you are human: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+                            </p>
+
+                            <div class="form-group">
+                                <label for="full-name">Full Name <span class="required-mark" aria-hidden="true">*</span></label>
+                                <input
+                                    type="text"
+                                    id="full-name"
+                                    name="name"
+                                    required
+                                    maxlength="100"
+                                    autocomplete="name"
+                                    enterkeyhint="next"
+                                    data-error="name-error"
+                                >
+                                <div id="name-error" class="error-msg">Please enter your full name.</div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">Email Address <span class="required-mark" aria-hidden="true">*</span></label>
+                                    <input
+                                        type="email"
+                                        id="email"
+                                        name="email"
+                                        required
+                                        maxlength="150"
+                                        autocomplete="email"
+                                        autocorrect="off"
+                                        autocapitalize="none"
+                                        spellcheck="false"
+                                        enterkeyhint="next"
+                                        data-error="email-error"
+                                    >
+                                    <div id="email-error" class="error-msg">Please enter a valid email address (for example, name@example.com).</div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="phone">Phone Number <span class="required-mark" aria-hidden="true">*</span></label>
+                                    <input
+                                        type="tel"
+                                        id="phone"
+                                        name="phone"
+                                        required
+                                        maxlength="30"
+                                        autocomplete="tel"
+                                        inputmode="tel"
+                                        enterkeyhint="next"
+                                        data-error="phone-error"
+                                    >
+                                    <div id="phone-error" class="error-msg">Please enter a phone number where we can reach you.</div>
+                                </div>
+                            </div>
+
+                            <fieldset class="form-fieldset">
+                                <legend>Area of Legal Interest <span class="required-mark" aria-hidden="true">*</span></legend>
+                                <div class="radio-group">
+                                    <div class="radio-option">
+                                        <input type="radio" id="area-bankruptcy" name="practice-area" value="Bankruptcy" required data-error="area-error">
+                                        <label for="area-bankruptcy">Bankruptcy</label>
+                                    </div>
+                                    <div class="radio-option">
+                                        <input type="radio" id="area-trademark" name="practice-area" value="Intellectual Property - Trademarks" data-error="area-error">
+                                        <label for="area-trademark">Intellectual Property / Trademarks</label>
+                                    </div>
+                                    <div class="radio-option">
+                                        <input type="radio" id="area-other" name="practice-area" value="General Inquiry" data-error="area-error">
+                                        <label for="area-other">General / Other Inquiry</label>
+                                    </div>
+                                </div>
+                                <div id="area-error" class="error-msg">Please select an area of legal interest.</div>
+                            </fieldset>
+
+                            <div class="form-group">
+                                <label for="message">How Can We Help? <span class="required-mark" aria-hidden="true">*</span></label>
+                                <span id="message-hint" class="field-hint">Please share a brief summary of your situation. Do not include confidential or sensitive details.</span>
+                                <textarea
+                                    id="message"
+                                    name="message"
+                                    rows="5"
+                                    required
+                                    maxlength="2000"
+                                    aria-describedby="message-hint"
+                                    data-error="message-error"
+                                ></textarea>
+                                <div id="message-error" class="error-msg">Please tell us briefly how our office can help you.</div>
+                            </div>
+
+                            <button type="submit" id="inquiry-submit" class="btn btn-primary btn-block">Send Inquiry</button>
+
+                            <div id="form-status" class="form-status" role="status" aria-live="polite" hidden></div>
+
+                            <p class="form-disclaimer">
+                                Submitting this form does not establish an attorney-client relationship. Please do not submit confidential or time-sensitive information through this form.
+                            </p>
+                        </form>
+                    </div>
+
+                    <aside class="contact-info-wrapper" aria-label="Office Contact Details">
+                        <div class="contact-info-card">
+                            <div class="contact-item">
+                                <div class="contact-icon" aria-hidden="true">
+                                    <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+                                </div>
+                                <div class="contact-details">
+                                    <h3>Correspondence Office</h3>
+                                    <p>801 Travis Street Suite 2101<br>Houston, TX 77002</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon" aria-hidden="true">
+                                    <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/></svg>
+                                </div>
+                                <div class="contact-details">
+                                    <h3>Phone</h3>
+                                    <p><a href="tel:+17138997044">(713) 899-7044</a></p>
+                                    <p class="contact-note">Monday – Friday, 9:00 AM – 5:00 PM CST</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon" aria-hidden="true">
+                                    <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                                </div>
+                                <div class="contact-details">
+                                    <h3>Email</h3>
+                                    <p><a href="mailto:jcarter@jmcarterlaw.com">jcarter@jmcarterlaw.com</a></p>
+                                    <p class="contact-note">Direct office inquiries</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="consultation-cta">
+                            <h3>Jurisdictions Served</h3>
+                            <p>Licensed in the State of New Jersey and authorized to practice in federal courts in the Southern District of Texas, New Jersey, and Nebraska.</p>
+                            <a href="tel:+17138997044" class="btn btn-primary">Call (713) 899-7044</a>
+                        </div>
+                    </aside>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
@@ -72,50 +220,50 @@
                 <div class="footer-section">
                     <h3 class="footer-title">Carter Law & Associates</h3>
                     <p class="footer-description">Professional legal services with integrity, dedication, and results.</p>
+                    <p class="footer-description">Authorized to Practice: State of New Jersey, Southern District of Texas, and Nebraska.</p>
                     <div class="footer-social">
-                        <a href="https://www.facebook.com/CarterLaw25" target="_blank" class="social-link"><i class="fab fa-facebook"></i></a>
-                        <a href="https://www.instagram.com/lawbycarter/" target="_blank" class="social-link"><i class="fab fa-instagram"></i></a>
-                        <!-- <a href="#" class="social-link"><i class="fab fa-twitter"></i></a> -->
+                        <a href="https://www.facebook.com/CarterLaw25" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Carter Law & Associates on Facebook">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99A10 10 0 0 0 22 12z"/></svg>
+                        </a>
+                        <a href="https://www.instagram.com/lawbycarter/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Carter Law & Associates on Instagram">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>
+                        </a>
                     </div>
                 </div>
-                
+
                 <div class="footer-section">
                     <h4 class="footer-subtitle">Practice Areas</h4>
                     <ul class="footer-links">
                         <li><a href="services/bankrupt.html">Bankruptcy</a></li>
-                        <li><a href="services/trademark.html">Intellectual Property-Trademarks</a></li>
-                        <!-- <li><a href="services/estate-planning.html">Estate Planning</a></li>
-                        <li><a href="services/business-law.html">Business Law</a></li> -->
+                        <li><a href="services/trademark.html">Intellectual Property – Trademarks</a></li>
                     </ul>
                 </div>
-                
+
                 <div class="footer-section">
                     <h4 class="footer-subtitle">Contact Info</h4>
                     <div class="contact-info">
-                        <p><i class="fas fa-map-marker-alt"></i> 801 Travis Street Suite 2101, Houston, TX 77002</p>
-                        <p><i class="fas fa-phone"></i> (713) 899-7044</p>
-                        <p><i class="fas fa-envelope"></i> jcarter@jmcarterlaw.com</p>
+                        <p><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg> 801 Travis Street Suite 2101, Houston, TX 77002</p>
+                        <p><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/></svg> <a href="tel:+17138997044">(713) 899-7044</a></p>
+                        <p><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg> <a href="mailto:jcarter@jmcarterlaw.com">jcarter@jmcarterlaw.com</a></p>
                     </div>
                 </div>
-                
+
                 <div class="footer-section">
                     <h4 class="footer-subtitle">Office Hours</h4>
                     <div class="office-hours">
-                        <p>Monday - Friday: 9:00 AM - 5:00 PM</p>
+                        <p>Monday – Friday: 9:00 AM – 5:00 PM</p>
                         <p>Saturday: Closed</p>
                         <p>Sunday: Closed</p>
-                        <!-- <p class="emergency-note">Emergency consultations available 24/7</p> -->
                     </div>
                 </div>
             </div>
-            
+
             <div class="footer-bottom">
-                <p>&copy; 2025 Carter Law & Associates. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+                <p>&copy; 2026 Carter Law & Associates, PLLC. All rights reserved.</p>
             </div>
         </div>
     </footer>
 
-    <script src="assets/scripts.js"></script>
-
+    <script defer src="assets/scripts.js"></script>
 </body>
 </html>
