@@ -179,7 +179,7 @@
             statusBox.classList.add('is-success');
             statusBox.hidden = false;
         } catch {
-            statusBox.innerHTML = 'We could not send your inquiry right now. Please try again, call <a href="tel:+17138997044">(713) 899-7044</a>, or email <a href="mailto:jcarter@jmcarterlaw.com">jcarter@jmcarterlaw.com</a> directly.';
+            statusBox.innerHTML = 'We could not send your inquiry right now. Please try again, call <a href="tel:+17138997044">(713) 899-7044</a>, or email <a href="mailto:info@jmcarterlaw.com">info@jmcarterlaw.com</a> directly.';
             statusBox.classList.add('is-error');
             statusBox.hidden = false;
         } finally {
